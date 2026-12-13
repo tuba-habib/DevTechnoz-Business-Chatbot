@@ -1,4 +1,7 @@
 # DevTechnoz Business Assistant Chatbot
+> **Update:** Groq retired the Llama 3.3 70B model on 16 August 2026, so this notebook no longer runs as is.
+> A rebuilt version that works for any business, in English, Roman Urdu and Urdu, is now live on Agensi:
+> [Business Chatbot Builder](https://www.agensi.io/skills/business-chatbot-builder)
 
 ## About This Project
 
